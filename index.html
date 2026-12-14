@@ -82,7 +82,7 @@ footer{padding:3rem 0 2rem;color:var(--muted);font-size:.9rem}
       <p class="role">Graphic Designer, Voice-Over, Music</p>
       <p class="intro">Fourth-year BSIT student and aspiring creative intern exploring digital graphics, voice-over, and music production.</p>
       <a class="btn" href="#work">See my work</a>
-      <a class="btn ghost" href="ROMEO_RESUME_updated_v3.pdf" download>Download CV</a>
+      <a class="btn ghost" href="ROMEO_SALVATIERRA_JR_CV.pdf" download>Download CV</a>
     </div>
 
     <section id="work" class="work">
@@ -187,7 +187,7 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"&&modal.class
       e.preventDefault();
       var bin=atob(CV),u=new Uint8Array(bin.length);
       for(var i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);
-      d.save({filename:"ROMEO_RESUME_updated_v3.pdf",data:new Blob([u],{type:"application/pdf"})}).catch(function(){});
+      d.save({filename:"ROMEO_SALVATIERRA_JR_CV.pdf",data:new Blob([u],{type:"application/pdf"})}).catch(function(){});
     }
     a.addEventListener("click",go);a.addEventListener("keydown",go);
   }).catch(function(){});
